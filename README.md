@@ -4,7 +4,7 @@
 📍 London, United Kingdom
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayush%20Sisodiya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-sisodiya-973695188/)
-[![Email](https://img.shields.io/badge/Email-ayushsisodiya1993%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ayushsisodiya1993@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ayushsisodiya786%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ayushsisodiya786@gmail.com)
 
 ---
 
